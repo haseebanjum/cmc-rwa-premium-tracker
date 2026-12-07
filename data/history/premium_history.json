@@ -1,0 +1,1986 @@
+{
+  "generated_at": "2026-12-01T12:23:00.754965+00:00",
+  "days": 30,
+  "history": {
+    "NVDAB": {
+      "stock": "NVDA",
+      "name": "NVIDIA",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 207.7875,
+          "stock_close": 202.06,
+          "premium_pct": 2.83
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 203.3144,
+          "stock_close": 206.69,
+          "premium_pct": -1.63
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 203.9907,
+          "stock_close": 200.13,
+          "premium_pct": 1.93
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 198.7536,
+          "stock_close": 181.6,
+          "premium_pct": 9.45
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 185.4118,
+          "stock_close": 186.64,
+          "premium_pct": -0.66
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 178.7994,
+          "stock_close": 178.67,
+          "premium_pct": 0.07
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 179.5377,
+          "stock_close": 168.89,
+          "premium_pct": 6.3
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 172.7056,
+          "stock_close": 173.73,
+          "premium_pct": -0.59
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 160.4001,
+          "stock_close": 166.19,
+          "premium_pct": -3.48
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 164.4589,
+          "stock_close": 162.85,
+          "premium_pct": 0.99
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 161.8081,
+          "stock_close": 156.14,
+          "premium_pct": 3.63
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 157.8691,
+          "stock_close": 155.46,
+          "premium_pct": 1.55
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 157.3112,
+          "stock_close": 150.96,
+          "premium_pct": 4.21
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 152.063,
+          "stock_close": 145.98,
+          "premium_pct": 4.17
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 143.7467,
+          "stock_close": 125.53,
+          "premium_pct": 14.51
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 134.1868,
+          "stock_close": 165.05,
+          "premium_pct": -18.7
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 163.4171,
+          "stock_close": 155.38,
+          "premium_pct": 5.17
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 152.0838,
+          "stock_close": 149.3,
+          "premium_pct": 1.86
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 154.8015,
+          "stock_close": 150.49,
+          "premium_pct": 2.86
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 150.3046,
+          "stock_close": 152.55,
+          "premium_pct": -1.47
+        }
+      ]
+    },
+    "MUB": {
+      "stock": "MU",
+      "name": "Micron Technology",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 913.1018,
+          "stock_close": 833.59,
+          "premium_pct": 9.54
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 838.2891,
+          "stock_close": 855.1,
+          "premium_pct": -1.97
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 831.8555,
+          "stock_close": 795.23,
+          "premium_pct": 4.61
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 774.8829,
+          "stock_close": 656.39,
+          "premium_pct": 18.05
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 687.5837,
+          "stock_close": 690.0,
+          "premium_pct": -0.35
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 691.4061,
+          "stock_close": 733.15,
+          "premium_pct": -5.69
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 729.5069,
+          "stock_close": 725.11,
+          "premium_pct": 0.61
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 756.7259,
+          "stock_close": 811.3,
+          "premium_pct": -6.73
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 785.3878,
+          "stock_close": 798.44,
+          "premium_pct": -1.63
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 797.1441,
+          "stock_close": 778.31,
+          "premium_pct": 2.42
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 750.4994,
+          "stock_close": 719.02,
+          "premium_pct": 4.38
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 727.5701,
+          "stock_close": 712.42,
+          "premium_pct": 2.13
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 726.0318,
+          "stock_close": 705.27,
+          "premium_pct": 2.94
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 718.8007,
+          "stock_close": 690.44,
+          "premium_pct": 4.11
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 669.8158,
+          "stock_close": 594.51,
+          "premium_pct": 12.67
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 627.9354,
+          "stock_close": 707.7,
+          "premium_pct": -11.27
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 702.8802,
+          "stock_close": 629.79,
+          "premium_pct": 11.61
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 607.623,
+          "stock_close": 601.25,
+          "premium_pct": 1.06
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 636.4884,
+          "stock_close": 646.95,
+          "premium_pct": -1.62
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 674.9185,
+          "stock_close": 690.46,
+          "premium_pct": -2.25
+        }
+      ]
+    },
+    "TSLAB": {
+      "stock": "TSLA",
+      "name": "Tesla",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 401.3056,
+          "stock_close": 403.82,
+          "premium_pct": -0.62
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 402.1947,
+          "stock_close": 398.5,
+          "premium_pct": 0.93
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 381.3168,
+          "stock_close": 385.19,
+          "premium_pct": -1.01
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 378.8721,
+          "stock_close": 343.69,
+          "premium_pct": 10.24
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 347.6138,
+          "stock_close": 358.22,
+          "premium_pct": -2.96
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 361.1871,
+          "stock_close": 378.05,
+          "premium_pct": -4.46
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 376.8607,
+          "stock_close": 379.78,
+          "premium_pct": -0.77
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 384.5145,
+          "stock_close": 390.84,
+          "premium_pct": -1.62
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 386.3384,
+          "stock_close": 397.45,
+          "premium_pct": -2.8
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 398.4002,
+          "stock_close": 390.22,
+          "premium_pct": 2.1
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 385.9732,
+          "stock_close": 379.74,
+          "premium_pct": 1.64
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 379.9381,
+          "stock_close": 380.11,
+          "premium_pct": -0.05
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 382.0742,
+          "stock_close": 383.72,
+          "premium_pct": -0.43
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 385.2377,
+          "stock_close": 374.41,
+          "premium_pct": 2.89
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 371.0246,
+          "stock_close": 345.82,
+          "premium_pct": 7.29
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 358.7863,
+          "stock_close": 385.46,
+          "premium_pct": -6.92
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 385.9336,
+          "stock_close": 384.68,
+          "premium_pct": 0.33
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 381.2023,
+          "stock_close": 380.14,
+          "premium_pct": 0.28
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 388.2987,
+          "stock_close": 400.0,
+          "premium_pct": -2.93
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 407.7822,
+          "stock_close": 413.73,
+          "premium_pct": -1.44
+        }
+      ]
+    },
+    "CRCLB": {
+      "stock": "CRCL",
+      "name": "Circle Internet Group",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 74.2045,
+          "stock_close": 72.08,
+          "premium_pct": 2.95
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 71.8116,
+          "stock_close": 75.22,
+          "premium_pct": -4.53
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 74.1951,
+          "stock_close": 76.12,
+          "premium_pct": -2.53
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 75.5665,
+          "stock_close": 69.48,
+          "premium_pct": 8.76
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 68.519,
+          "stock_close": 67.88,
+          "premium_pct": 0.94
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 66.1468,
+          "stock_close": 67.56,
+          "premium_pct": -2.09
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 67.8661,
+          "stock_close": 64.98,
+          "premium_pct": 4.44
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 65.6106,
+          "stock_close": 67.12,
+          "premium_pct": -2.25
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 65.7589,
+          "stock_close": 63.82,
+          "premium_pct": 3.04
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 62.1874,
+          "stock_close": 62.2,
+          "premium_pct": -0.02
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 58.2731,
+          "stock_close": 57.65,
+          "premium_pct": 1.08
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 57.9431,
+          "stock_close": 54.63,
+          "premium_pct": 6.06
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 55.9773,
+          "stock_close": 53.31,
+          "premium_pct": 5.0
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 54.5925,
+          "stock_close": 51.88,
+          "premium_pct": 5.23
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 50.6173,
+          "stock_close": 47.51,
+          "premium_pct": 6.54
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 50.0917,
+          "stock_close": 51.34,
+          "premium_pct": -2.43
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 50.8828,
+          "stock_close": 47.72,
+          "premium_pct": 6.63
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 47.1731,
+          "stock_close": 48.27,
+          "premium_pct": -2.27
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 50.1617,
+          "stock_close": 49.29,
+          "premium_pct": 1.77
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 50.3642,
+          "stock_close": 48.35,
+          "premium_pct": 4.17
+        }
+      ]
+    },
+    "SNDKB": {
+      "stock": "SNDK",
+      "name": "SanDisk",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 148.9636,
+          "stock_close": 134.385,
+          "premium_pct": 10.85
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 135.3275,
+          "stock_close": 140.815,
+          "premium_pct": -3.9
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 134.7938,
+          "stock_close": 129.675,
+          "premium_pct": 3.95
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 125.7565,
+          "stock_close": 100.8037,
+          "premium_pct": 24.75
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 107.1759,
+          "stock_close": 104.3825,
+          "premium_pct": 2.68
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 104.3943,
+          "stock_close": 110.8138,
+          "premium_pct": -5.79
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 110.4046,
+          "stock_close": 107.4987,
+          "premium_pct": 2.7
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 112.5043,
+          "stock_close": 122.2113,
+          "premium_pct": -7.94
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 118.2633,
+          "stock_close": 117.1825,
+          "premium_pct": 0.92
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 115.8375,
+          "stock_close": 110.6263,
+          "premium_pct": 4.71
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 105.982,
+          "stock_close": 101.1387,
+          "premium_pct": 4.79
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 102.6483,
+          "stock_close": 99.655,
+          "premium_pct": 3.0
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 101.9742,
+          "stock_close": 97.0275,
+          "premium_pct": 5.1
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 98.526,
+          "stock_close": 94.395,
+          "premium_pct": 4.38
+        }
+      ]
+    },
+    "AMDB": {
+      "stock": "AMD",
+      "name": "Advanced Micro Devices",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 518.6819,
+          "stock_close": 466.84,
+          "premium_pct": 11.1
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 471.2852,
+          "stock_close": 483.9,
+          "premium_pct": -2.61
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 506.8928,
+          "stock_close": 488.78,
+          "premium_pct": 3.71
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 477.8247,
+          "stock_close": 404.4,
+          "premium_pct": 18.16
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 424.9571,
+          "stock_close": 449.04,
+          "premium_pct": -5.36
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 455.2854,
+          "stock_close": 508.58,
+          "premium_pct": -10.48
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 504.3758,
+          "stock_close": 515.21,
+          "premium_pct": -2.1
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 534.4865,
+          "stock_close": 552.9,
+          "premium_pct": -3.33
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 561.3287,
+          "stock_close": 585.3,
+          "premium_pct": -4.1
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 576.7851,
+          "stock_close": 534.06,
+          "premium_pct": 8.0
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 516.8126,
+          "stock_close": 504.28,
+          "premium_pct": 2.49
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 513.0647,
+          "stock_close": 503.41,
+          "premium_pct": 1.92
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 510.9187,
+          "stock_close": 530.14,
+          "premium_pct": -3.63
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 535.205,
+          "stock_close": 489.19,
+          "premium_pct": 9.41
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 472.5508,
+          "stock_close": 424.39,
+          "premium_pct": 11.35
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 447.3228,
+          "stock_close": 453.46,
+          "premium_pct": -1.35
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 448.7978,
+          "stock_close": 413.27,
+          "premium_pct": 8.6
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 401.5478,
+          "stock_close": 406.03,
+          "premium_pct": -1.1
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 426.1569,
+          "stock_close": 424.54,
+          "premium_pct": 0.38
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 434.8593,
+          "stock_close": 427.78,
+          "premium_pct": 1.65
+        }
+      ]
+    },
+    "SPCXB": {
+      "stock": "SPCX",
+      "name": "SpaceX",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 138.0579,
+          "stock_close": 136.37,
+          "premium_pct": 1.24
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 136.9217,
+          "stock_close": 141.31,
+          "premium_pct": -3.11
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 133.6664,
+          "stock_close": 135.92,
+          "premium_pct": -1.66
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 133.6006,
+          "stock_close": 123.62,
+          "premium_pct": 8.07
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 126.5023,
+          "stock_close": 134.27,
+          "premium_pct": -5.79
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 137.199,
+          "stock_close": 142.07,
+          "premium_pct": -3.43
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 141.4232,
+          "stock_close": 143.09,
+          "premium_pct": -1.16
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 144.1765,
+          "stock_close": 139.75,
+          "premium_pct": 3.17
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 139.3127,
+          "stock_close": 139.94,
+          "premium_pct": -0.45
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 140.4173,
+          "stock_close": 139.11,
+          "premium_pct": 0.94
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 139.5266,
+          "stock_close": 137.36,
+          "premium_pct": 1.58
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 138.0848,
+          "stock_close": 141.7,
+          "premium_pct": -2.55
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 141.3139,
+          "stock_close": 143.5,
+          "premium_pct": -1.52
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 144.6944,
+          "stock_close": 138.43,
+          "premium_pct": 4.53
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 134.6708,
+          "stock_close": 127.79,
+          "premium_pct": 5.38
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 131.1267,
+          "stock_close": 133.35,
+          "premium_pct": -1.67
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 134.227,
+          "stock_close": 125.81,
+          "premium_pct": 6.69
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 124.0852,
+          "stock_close": 127.44,
+          "premium_pct": -2.63
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 132.5269,
+          "stock_close": 133.59,
+          "premium_pct": -0.8
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 132.7548,
+          "stock_close": 137.92,
+          "premium_pct": -3.75
+        }
+      ]
+    },
+    "EWYB": {
+      "stock": "EWY",
+      "name": "iShares MSCI South Korea ETF",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 159.1145,
+          "stock_close": 151.62,
+          "premium_pct": 4.94
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 152.7444,
+          "stock_close": 155.06,
+          "premium_pct": -1.49
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 150.4459,
+          "stock_close": 152.12,
+          "premium_pct": -1.1
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 147.6681,
+          "stock_close": 131.65,
+          "premium_pct": 12.17
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 137.3162,
+          "stock_close": 137.01,
+          "premium_pct": 0.22
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 136.8145,
+          "stock_close": 142.1,
+          "premium_pct": -3.72
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 140.9076,
+          "stock_close": 139.18,
+          "premium_pct": 1.24
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 144.8597,
+          "stock_close": 147.81,
+          "premium_pct": -2.0
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 145.2293,
+          "stock_close": 145.38,
+          "premium_pct": -0.1
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 144.6339,
+          "stock_close": 142.78,
+          "premium_pct": 1.3
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 139.2878,
+          "stock_close": 136.55,
+          "premium_pct": 2.0
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 136.6223,
+          "stock_close": 135.32,
+          "premium_pct": 0.96
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 137.6675,
+          "stock_close": 136.73,
+          "premium_pct": 0.69
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 138.573,
+          "stock_close": 134.59,
+          "premium_pct": 2.96
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 132.9539,
+          "stock_close": 123.26,
+          "premium_pct": 7.86
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 127.5756,
+          "stock_close": 135.72,
+          "premium_pct": -6.0
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 136.563,
+          "stock_close": 130.7,
+          "premium_pct": 4.49
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 128.9655,
+          "stock_close": 129.19,
+          "premium_pct": -0.17
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 133.4643,
+          "stock_close": 135.86,
+          "premium_pct": -1.76
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 141.7478,
+          "stock_close": 144.75,
+          "premium_pct": -2.07
+        }
+      ]
+    },
+    "AAPLB": {
+      "stock": "AAPL",
+      "name": "Apple",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 344.8399,
+          "stock_close": 338.32,
+          "premium_pct": 1.93
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 330.2698,
+          "stock_close": 331.9,
+          "premium_pct": -0.49
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 329.4536,
+          "stock_close": 349.51,
+          "premium_pct": -5.74
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 349.2666,
+          "stock_close": 344.17,
+          "premium_pct": 1.48
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 342.183,
+          "stock_close": 342.37,
+          "premium_pct": -0.05
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 345.0985,
+          "stock_close": 350.69,
+          "premium_pct": -1.59
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 351.3151,
+          "stock_close": 348.51,
+          "premium_pct": 0.8
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 347.9801,
+          "stock_close": 355.63,
+          "premium_pct": -2.15
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 355.8325,
+          "stock_close": 354.88,
+          "premium_pct": 0.27
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 356.2703,
+          "stock_close": 356.27,
+          "premium_pct": 0.0
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 357.0049,
+          "stock_close": 352.78,
+          "premium_pct": 1.2
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 353.2262,
+          "stock_close": 351.91,
+          "premium_pct": 0.37
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 350.2823,
+          "stock_close": 352.45,
+          "premium_pct": -0.62
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 354.1949,
+          "stock_close": 349.21,
+          "premium_pct": 1.43
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 350.2854,
+          "stock_close": 342.56,
+          "premium_pct": 2.26
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 348.3759,
+          "stock_close": 349.08,
+          "premium_pct": -0.2
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 350.508,
+          "stock_close": 354.07,
+          "premium_pct": -1.01
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 353.1189,
+          "stock_close": 355.58,
+          "premium_pct": -0.69
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 358.7514,
+          "stock_close": 358.54,
+          "premium_pct": 0.06
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 359.2561,
+          "stock_close": 354.0,
+          "premium_pct": 1.48
+        }
+      ]
+    },
+    "GOOGLB": {
+      "stock": "GOOGL",
+      "name": "Alphabet",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 284.1453,
+          "stock_close": 278.99,
+          "premium_pct": 1.85
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 279.4483,
+          "stock_close": 280.03,
+          "premium_pct": -0.21
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 275.4113,
+          "stock_close": 288.93,
+          "premium_pct": -4.68
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 288.1602,
+          "stock_close": 282.57,
+          "premium_pct": 1.98
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 283.2528,
+          "stock_close": 284.78,
+          "premium_pct": -0.54
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 288.7949,
+          "stock_close": 288.15,
+          "premium_pct": 0.22
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 290.4461,
+          "stock_close": 287.38,
+          "premium_pct": 1.07
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 291.2036,
+          "stock_close": 293.45,
+          "premium_pct": -0.77
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 295.0051,
+          "stock_close": 298.7,
+          "premium_pct": -1.24
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 299.8565,
+          "stock_close": 295.77,
+          "premium_pct": 1.38
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 293.5265,
+          "stock_close": 283.72,
+          "premium_pct": 3.46
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 284.7035,
+          "stock_close": 280.2,
+          "premium_pct": 1.61
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 281.5481,
+          "stock_close": 282.44,
+          "premium_pct": -0.32
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 286.0654,
+          "stock_close": 272.66,
+          "premium_pct": 4.92
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 272.3155,
+          "stock_close": 265.29,
+          "premium_pct": 2.65
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 274.8031,
+          "stock_close": 282.1,
+          "premium_pct": -2.59
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 284.773,
+          "stock_close": 279.05,
+          "premium_pct": 2.05
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 276.42,
+          "stock_close": 273.1,
+          "premium_pct": 1.22
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 280.4756,
+          "stock_close": 274.96,
+          "premium_pct": 2.01
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 279.1505,
+          "stock_close": 295.16,
+          "premium_pct": -5.42
+        }
+      ]
+    },
+    "MSFTB": {
+      "stock": "MSFT",
+      "name": "Microsoft",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 524.4153,
+          "stock_close": 507.12,
+          "premium_pct": 3.41
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 506.7559,
+          "stock_close": 520.99,
+          "premium_pct": -2.73
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 513.157,
+          "stock_close": 555.8,
+          "premium_pct": -7.67
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 552.2059,
+          "stock_close": 535.93,
+          "premium_pct": 3.04
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 531.7101,
+          "stock_close": 530.61,
+          "premium_pct": 0.21
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 538.8259,
+          "stock_close": 545.18,
+          "premium_pct": -1.17
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 546.5601,
+          "stock_close": 533.16,
+          "premium_pct": 2.51
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 536.2978,
+          "stock_close": 521.13,
+          "premium_pct": 2.91
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 521.2469,
+          "stock_close": 523.0,
+          "premium_pct": -0.34
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 520.9145,
+          "stock_close": 523.88,
+          "premium_pct": -0.57
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 523.4523,
+          "stock_close": 517.99,
+          "premium_pct": 1.05
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 517.8617,
+          "stock_close": 506.24,
+          "premium_pct": 2.3
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 506.642,
+          "stock_close": 508.29,
+          "premium_pct": -0.32
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 511.2712,
+          "stock_close": 498.3,
+          "premium_pct": 2.6
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 494.6971,
+          "stock_close": 484.52,
+          "premium_pct": 2.1
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 498.1291,
+          "stock_close": 492.5,
+          "premium_pct": 1.14
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 494.7756,
+          "stock_close": 496.13,
+          "premium_pct": -0.27
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 492.8855,
+          "stock_close": 489.93,
+          "premium_pct": 0.6
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 500.5457,
+          "stock_close": 492.85,
+          "premium_pct": 1.56
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 495.5746,
+          "stock_close": 487.2,
+          "premium_pct": 1.72
+        }
+      ]
+    },
+    "AMZNB": {
+      "stock": "AMZN",
+      "name": "Amazon",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 241.802,
+          "stock_close": 245.63,
+          "premium_pct": -1.56
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 244.9309,
+          "stock_close": 250.69,
+          "premium_pct": -2.3
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 246.1698,
+          "stock_close": 266.03,
+          "premium_pct": -7.47
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 264.518,
+          "stock_close": 260.21,
+          "premium_pct": 1.66
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 258.1505,
+          "stock_close": 259.3,
+          "premium_pct": -0.44
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 262.6239,
+          "stock_close": 266.93,
+          "premium_pct": -1.61
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 267.9122,
+          "stock_close": 270.87,
+          "premium_pct": -1.09
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 272.9432,
+          "stock_close": 266.17,
+          "premium_pct": 2.54
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 266.1877,
+          "stock_close": 267.44,
+          "premium_pct": -0.47
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 267.9012,
+          "stock_close": 266.66,
+          "premium_pct": 0.47
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 264.5743,
+          "stock_close": 257.75,
+          "premium_pct": 2.65
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 258.1472,
+          "stock_close": 257.89,
+          "premium_pct": 0.1
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 258.4045,
+          "stock_close": 267.74,
+          "premium_pct": -3.49
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 269.8014,
+          "stock_close": 257.37,
+          "premium_pct": 4.83
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 255.3234,
+          "stock_close": 246.82,
+          "premium_pct": 3.45
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 254.5928,
+          "stock_close": 255.39,
+          "premium_pct": -0.31
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 256.9623,
+          "stock_close": 252.29,
+          "premium_pct": 1.85
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 250.2517,
+          "stock_close": 244.43,
+          "premium_pct": 2.38
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 250.5052,
+          "stock_close": 254.12,
+          "premium_pct": -1.42
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 258.2182,
+          "stock_close": 258.74,
+          "premium_pct": -0.2
+        }
+      ]
+    },
+    "METAB": {
+      "stock": "META",
+      "name": "Meta Platforms",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 618.6759,
+          "stock_close": 606.73,
+          "premium_pct": 1.97
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 607.2103,
+          "stock_close": 621.03,
+          "premium_pct": -2.23
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 612.5347,
+          "stock_close": 630.0,
+          "premium_pct": -2.77
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 626.5317,
+          "stock_close": 605.08,
+          "premium_pct": 3.55
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 602.848,
+          "stock_close": 610.15,
+          "premium_pct": -1.2
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 619.8563,
+          "stock_close": 641.37,
+          "premium_pct": -3.35
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 643.4564,
+          "stock_close": 641.39,
+          "premium_pct": 0.32
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 648.798,
+          "stock_close": 628.77,
+          "premium_pct": 3.19
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 628.8435,
+          "stock_close": 623.61,
+          "premium_pct": 0.84
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 624.9843,
+          "stock_close": 641.69,
+          "premium_pct": -2.6
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 635.844,
+          "stock_close": 626.41,
+          "premium_pct": 1.51
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 624.6497,
+          "stock_close": 618.87,
+          "premium_pct": 0.93
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 618.5972,
+          "stock_close": 616.38,
+          "premium_pct": 0.36
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 618.6293,
+          "stock_close": 596.22,
+          "premium_pct": 3.76
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 587.5412,
+          "stock_close": 560.84,
+          "premium_pct": 4.76
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 578.9519,
+          "stock_close": 597.6,
+          "premium_pct": -3.12
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 601.8594,
+          "stock_close": 589.82,
+          "premium_pct": 2.04
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 584.3606,
+          "stock_close": 609.89,
+          "premium_pct": -4.19
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 623.5972,
+          "stock_close": 628.96,
+          "premium_pct": -0.85
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 636.2272,
+          "stock_close": 633.47,
+          "premium_pct": 0.44
+        }
+      ]
+    },
+    "COINB": {
+      "stock": "COIN",
+      "name": "Coinbase",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 146.8262,
+          "stock_close": 137.83,
+          "premium_pct": 6.53
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 137.3912,
+          "stock_close": 145.45,
+          "premium_pct": -5.54
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 142.6632,
+          "stock_close": 151.5,
+          "premium_pct": -5.83
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 151.6929,
+          "stock_close": 136.82,
+          "premium_pct": 10.87
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 136.6841,
+          "stock_close": 134.76,
+          "premium_pct": 1.43
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 132.3616,
+          "stock_close": 136.1,
+          "premium_pct": -2.75
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 135.6887,
+          "stock_close": 132.13,
+          "premium_pct": 2.69
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 133.1949,
+          "stock_close": 136.27,
+          "premium_pct": -2.26
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 133.6148,
+          "stock_close": 130.67,
+          "premium_pct": 2.25
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 127.1086,
+          "stock_close": 127.65,
+          "premium_pct": -0.42
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 120.2245,
+          "stock_close": 119.84,
+          "premium_pct": 0.32
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 120.1665,
+          "stock_close": 115.02,
+          "premium_pct": 4.47
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 116.2146,
+          "stock_close": 110.51,
+          "premium_pct": 5.16
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 113.1249,
+          "stock_close": 108.87,
+          "premium_pct": 3.91
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 106.3614,
+          "stock_close": 101.97,
+          "premium_pct": 4.31
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 106.5191,
+          "stock_close": 108.78,
+          "premium_pct": -2.08
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 107.251,
+          "stock_close": 102.35,
+          "premium_pct": 4.79
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 101.239,
+          "stock_close": 103.72,
+          "premium_pct": -2.39
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 107.5492,
+          "stock_close": 107.04,
+          "premium_pct": 0.48
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 107.9723,
+          "stock_close": 103.91,
+          "premium_pct": 3.91
+        }
+      ]
+    },
+    "PLTRB": {
+      "stock": "PLTR",
+      "name": "Palantir",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 187.5316,
+          "stock_close": 178.34,
+          "premium_pct": 5.15
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 170.1561,
+          "stock_close": 175.4,
+          "premium_pct": -2.99
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 169.9858,
+          "stock_close": 171.7,
+          "premium_pct": -1.0
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 168.7845,
+          "stock_close": 154.99,
+          "premium_pct": 8.9
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 157.1133,
+          "stock_close": 160.38,
+          "premium_pct": -2.04
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 162.8424,
+          "stock_close": 169.2,
+          "premium_pct": -3.76
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 169.1992,
+          "stock_close": 168.82,
+          "premium_pct": 0.22
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 172.2269,
+          "stock_close": 172.4,
+          "premium_pct": -0.1
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 169.6187,
+          "stock_close": 171.58,
+          "premium_pct": -1.14
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 171.7132,
+          "stock_close": 167.99,
+          "premium_pct": 2.22
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 165.8166,
+          "stock_close": 160.39,
+          "premium_pct": 3.38
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 160.1287,
+          "stock_close": 156.56,
+          "premium_pct": 2.28
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 157.9079,
+          "stock_close": 156.67,
+          "premium_pct": 0.79
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 158.3916,
+          "stock_close": 153.68,
+          "premium_pct": 3.07
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 150.6413,
+          "stock_close": 143.49,
+          "premium_pct": 4.98
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 148.8783,
+          "stock_close": 159.36,
+          "premium_pct": -6.58
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 159.4314,
+          "stock_close": 161.18,
+          "premium_pct": -1.08
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 158.4245,
+          "stock_close": 163.59,
+          "premium_pct": -3.16
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 168.8495,
+          "stock_close": 172.17,
+          "premium_pct": -1.93
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 173.9468,
+          "stock_close": 168.39,
+          "premium_pct": 3.3
+        }
+      ]
+    },
+    "HOODB": {
+      "stock": "HOOD",
+      "name": "Robinhood",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "token_avg": 86.5203,
+          "stock_close": 83.84,
+          "premium_pct": 3.2
+        },
+        {
+          "date": "2026-11-03",
+          "token_avg": 83.9279,
+          "stock_close": 85.68,
+          "premium_pct": -2.04
+        },
+        {
+          "date": "2026-11-04",
+          "token_avg": 82.9903,
+          "stock_close": 87.41,
+          "premium_pct": -5.06
+        },
+        {
+          "date": "2026-11-05",
+          "token_avg": 87.1849,
+          "stock_close": 78.39,
+          "premium_pct": 11.22
+        },
+        {
+          "date": "2026-11-06",
+          "token_avg": 79.3433,
+          "stock_close": 80.91,
+          "premium_pct": -1.94
+        },
+        {
+          "date": "2026-11-09",
+          "token_avg": 80.4732,
+          "stock_close": 83.32,
+          "premium_pct": -3.42
+        },
+        {
+          "date": "2026-11-10",
+          "token_avg": 83.1761,
+          "stock_close": 81.33,
+          "premium_pct": 2.27
+        },
+        {
+          "date": "2026-11-11",
+          "token_avg": 82.3598,
+          "stock_close": 84.58,
+          "premium_pct": -2.62
+        },
+        {
+          "date": "2026-11-12",
+          "token_avg": 83.2943,
+          "stock_close": 81.35,
+          "premium_pct": 2.39
+        },
+        {
+          "date": "2026-11-13",
+          "token_avg": 80.0166,
+          "stock_close": 77.86,
+          "premium_pct": 2.77
+        },
+        {
+          "date": "2026-11-16",
+          "token_avg": 74.7893,
+          "stock_close": 72.06,
+          "premium_pct": 3.79
+        },
+        {
+          "date": "2026-11-17",
+          "token_avg": 72.5175,
+          "stock_close": 69.19,
+          "premium_pct": 4.81
+        },
+        {
+          "date": "2026-11-18",
+          "token_avg": 69.8904,
+          "stock_close": 69.17,
+          "premium_pct": 1.04
+        },
+        {
+          "date": "2026-11-19",
+          "token_avg": 71.1254,
+          "stock_close": 68.65,
+          "premium_pct": 3.61
+        },
+        {
+          "date": "2026-11-20",
+          "token_avg": 66.9489,
+          "stock_close": 62.17,
+          "premium_pct": 7.69
+        },
+        {
+          "date": "2026-11-23",
+          "token_avg": 65.7817,
+          "stock_close": 67.37,
+          "premium_pct": -2.36
+        },
+        {
+          "date": "2026-11-24",
+          "token_avg": 67.1823,
+          "stock_close": 65.65,
+          "premium_pct": 2.33
+        },
+        {
+          "date": "2026-11-25",
+          "token_avg": 64.2826,
+          "stock_close": 65.78,
+          "premium_pct": -2.28
+        },
+        {
+          "date": "2026-11-27",
+          "token_avg": 68.8555,
+          "stock_close": 67.92,
+          "premium_pct": 1.38
+        },
+        {
+          "date": "2026-11-30",
+          "token_avg": 69.2832,
+          "stock_close": 69.31,
+          "premium_pct": -0.04
+        }
+      ]
+    }
+  }
+}

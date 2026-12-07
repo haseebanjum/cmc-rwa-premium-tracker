@@ -1,0 +1,8 @@
+.env
+__pycache__/
+data/cache/
+results/
+demo-video.mp4
+demo_build/*.mp4
+demo_build/nar*.mp3
+*.pyc

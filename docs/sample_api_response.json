@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rwa_assets": [
+      {
+        "name": "Nvidia Corp",
+        "symbol": "NVDA",
+        "slug": "nvidia",
+        "quotes": [
+          {
+            "symbol": "USD",
+            "crypto_id": 2781,
+            "average_tokenized_price": 158.8889001942225,
+            "tokenized_market_cap": 440979625.1079852,
+            "tokenized_volume_24h": 246714639.73971117,
+            "last_updated": "2026-12-01T12:22:05.000Z"
+          }
+        ],
+        "rwa_id": 2,
+        "asset_type": "stock",
+        "rwa_rank": 3,
+        "has_tokens": true,
+        "average_tokenized_price": 158.8889001942225,
+        "tokenized_market_cap": 440979625.1079852,
+        "tokenized_volume_24h": 246714639.73971117,
+        "last_updated": "2026-12-01T12:23:13.162Z",
+        "tokens": [
+          {
+            "symbol": "NVDAX",
+            "name": "NVIDIA tokenized stock (xStock)",
+            "price": 158.99722856104626,
+            "crypto_id": 36992,
+            "issuer_id": "6878977dcbbf471de3366e85",
+            "issuer_name": "Backed Assets",
+            "market_cap": 143098278.35345432,
+            "volume_24h": 50701103.17723463
+          },
+          {
+            "symbol": "NVDA.D",
+            "name": "NVIDIA tokenized stock (Dinari)",
+            "price": null,
+            "crypto_id": 28616,
+            "issuer_id": "688c6172abae9b5b9fb30359",
+            "issuer_name": "Dinari Assets",
+            "market_cap": null,
+            "volume_24h": null
+          },
+          {
+            "symbol": "NVDAon",
+            "name": "NVIDIA Tokenized Stock (Ondo)",
+            "price": 158.99038511524006,
+            "crypto_id": 38093,
+            "issuer_id": "688ca4ccabae9b5b9fb3167a",
+            "issuer_name": "Ondo Assets",
+            "market_cap": 36699182.69580246,
+            "volume_24h": 11793311.257111615
+          }
+        ]
+      },
+      {
+        "name": "Micron Technology Inc",
+        "symbol": "MU",
+        "slug": "micron-technology",
+        "quotes": [
+          {
+            "symbol": "USD",
+            "crypto_id": 2781,
+            "average_tokenized_price": 711.3643928499772,
+            "tokenized_market_cap": 150429286.42914948,
+            "tokenized_volume_24h": 42754538.21079893,
+            "last_updated": "2026-12-01T12:22:05.000Z"
+          }
+        ],
+        "rwa_id": 12,
+        "asset_type": "stock",
+        "rwa_rank": 19,
+        "has_tokens": true,
+        "average_tokenized_price": 711.3643928499772,
+        "tokenized_market_cap": 150429286.42914948,
+        "tokenized_volume_24h": 42754538.21079893,
+        "last_updated": "2026-12-01T12:23:13.129Z",
+        "tokens": [
+          {
+            "symbol": "MUon",
+            "name": "Micron Technology Tokenized Stock (Ondo)",
+            "price": 712.9541621681595,
+            "crypto_id": 38014,
+            "issuer_id": "688ca4ccabae9b5b9fb3167a",
+            "issuer_name": "Ondo Assets",
+            "market_cap": 24345888.49564703,
+            "volume_24h": 6365274.301630549
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology Inc (Derivatives)",
+            "price": 712.5350923919532,
+            "crypto_id": 39469,
+            "issuer_id": "695e11f774b54210f3b95dc3",
+            "issuer_name": "NA (Derivatives)",
+            "market_cap": 0,
+            "volume_24h": 0
+          },
+          {
+            "symbol": "MUx",
+            "name": "Micron Technology tokenized stock (xStock)",
+            "price": 711.5567996831961,
+            "crypto_id": 40175,
+            "issuer_id": "6878977dcbbf471de3366e85",
+            "issuer_name": "Backed Assets",
+            "market_cap": 25636641.734826002,
+            "volume_24h": 2869704.8041195385
+          }
+        ]
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-01T12:23:30.570Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 6,
+    "credit_count": 1
+  }
+}

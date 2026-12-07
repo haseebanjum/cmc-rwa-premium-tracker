@@ -1,0 +1,23 @@
+CMC transport: helper (live calls: 1, Yahoo calls: 16)
+
+Token   Stock     Token $   Close $    Live $ Prem vs close Prem vs live  Session
+------------------------------------------------------------------------------------
+HOODB   HOOD        74.27     69.31     74.15        +7.15%       +0.16%  pre-market
+COINB   COIN       111.27    103.91    111.21        +7.08%       +0.05%  pre-market
+CRCLB   CRCL        51.75     48.35     51.75        +7.03%       -0.01%  pre-market
+NVDAB   NVDA       158.47    152.55    158.47        +3.88%       +0.00%  pre-market
+AMDB    AMD        441.74    427.78    441.50        +3.26%       +0.05%  pre-market
+MUB     MU         710.35    690.46    709.71        +2.88%       +0.09%  pre-market
+SNDKB   SNDK        91.72     89.83     91.55        +2.10%       +0.18%  pre-market
+EWYB    EWY        147.48    144.75    147.82        +1.89%       -0.23%  pre-market
+PLTRB   PLTR       170.69    168.39    170.22        +1.36%       +0.27%  pre-market
+SPCXB   SPCX       139.70    137.92    139.75        +1.29%       -0.04%  pre-market
+TSLAB   TSLA       415.71    413.73    415.88        +0.48%       -0.04%  pre-market
+METAB   META       636.50    633.47    637.44        +0.48%       -0.15%  pre-market
+GOOGLB  GOOGL      295.85    295.16    295.71        +0.23%       +0.05%  pre-market
+MSFTB   MSFT       484.39    487.20    485.01        -0.58%       -0.13%  pre-market
+AAPLB   AAPL       351.90    354.00    351.98        -0.59%       -0.02%  pre-market
+AMZNB   AMZN       256.01    258.74    255.79        -1.05%       +0.09%  pre-market
+
+16 pairs. Premium vs close uses the last regular close; premium vs live uses the latest traded price (incl. pre/post-market).
+wrote results/premiums_2026-12-01.{md,csv,json}
